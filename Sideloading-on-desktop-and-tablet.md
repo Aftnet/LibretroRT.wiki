@@ -5,3 +5,5 @@ App packages can be installed simply by double clicking the app package file, ju
 The App Installer launches and provides the basic app information as well as an install button, installation progress bar, and any relevant error messages.
 
 ![App installer window](http://i.imgur.com/wIZjOoY.png)
+
+Click install and let it run.
