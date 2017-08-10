@@ -8,8 +8,8 @@ Hardware requirements vary based on what system is being emulated - faster CPUs 
 # Installation
 RetriX is a UWP app that is distributed outside of the Windows 10 app store, since Microsoft has decided to ban all emulators. To use RetriX, you will need to sideload it to your device:
 
-- [PC, Tablet (Windows 10 desktop)](#)
-- [Phone (Windows 10 mobile)](#)
+- [PC, Tablet (Windows 10 desktop)](https://github.com/Aftnet/LibretroRT/wiki/Sideloading-on-desktop-and-tablet)
+- [Phone (Windows 10 mobile)](https://github.com/Aftnet/LibretroRT/wiki/Sideloading-on-mobile)
 - [Xbox One](#)
 
 # How to use
