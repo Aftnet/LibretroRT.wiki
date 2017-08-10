@@ -3,3 +3,5 @@ App packages can be installed simply by double clicking the app package file, ju
 ![Appx package icon](http://i.imgur.com/riwlYE6.png)
 
 The App Installer launches and provides the basic app information as well as an install button, installation progress bar, and any relevant error messages.
+
+![App installer window](http://i.imgur.com/wIZjOoY.png)
