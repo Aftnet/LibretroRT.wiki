@@ -10,7 +10,7 @@ RetriX is a UWP app that is distributed outside of the Windows 10 app store, sin
 
 - [PC, Tablet (Windows 10 desktop)](https://github.com/Aftnet/LibretroRT/wiki/Sideloading-on-desktop-and-tablet)
 - [Phone (Windows 10 mobile)](https://github.com/Aftnet/LibretroRT/wiki/Sideloading-on-mobile)
-- [Xbox One](#)
+- [Xbox One](https://github.com/Aftnet/LibretroRT/wiki/Sideloading-on-Xbox-One)
 
 # How to use
 ## Starting games
