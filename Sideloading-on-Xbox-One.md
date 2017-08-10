@@ -18,4 +18,17 @@ Once the Device Portal is opened, tick the "Enable Xbox Device Portal" tick box.
 It is recommended to also tick the "Require authentication to access Xbox Device Portal" tick box. This will make the Set Username and Password button appear. Not doing so opens the device portal to anyone in the same network as your Xbox
 
 ![Device portal settings](https://i.imgur.com/cZnjUR8.png)
-# Sideloading via device portal
+
+# Sideloading via the device portal
+
+Point your browser to the Xbox One's IP address and port as shown in the dev home (something like https://192.168.0.123:12345). You will receive a warning about untrusted SSL certificate: ignore it and proceed (how to do so depends on which browser you are using).
+
+Eventually you will reach the Xbox One device portal: click the green "Add" button
+
+![Xbox device portal](https://i.imgur.com/muWWRng.png)
+
+Click the "choose file" button and select RetriX's package file from your PC, then click next and follow the on screen prompts.
+
+![Sideload appx on Xbox One](https://i.imgur.com/6H6PqWc.png)
+
+RetriX will appear in the "My apps" section of the dash *when booting in dev mode*. You will not be able to access it when booting in retail mode.
