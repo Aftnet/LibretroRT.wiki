@@ -14,4 +14,6 @@ Should you get an error screen like this
 
 ![Smartscreen error desktop](http://i.imgur.com/XTphyMv.png)
 
-Click on "
+Click on "more info" to make the "run anyway" button appear: click it.
+
+![Smartscreen error run anyway](http://i.imgur.com/eD65F2O.png)
