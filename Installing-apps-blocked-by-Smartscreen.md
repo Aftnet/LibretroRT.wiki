@@ -5,3 +5,7 @@ If after downloading RetriX you see an error like the screenshot below you'll ne
 Choose "Go to downloads" and right click on the RetriX package
 
 ![Downloads](http://i.imgur.com/ziQPvb8.png)
+
+Select "Run anyway"
+
+![Context menu](http://i.imgur.com/ymYyiCe.png)
