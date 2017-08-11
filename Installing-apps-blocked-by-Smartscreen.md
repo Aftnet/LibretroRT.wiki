@@ -2,3 +2,6 @@ If after downloading RetriX you see an error like the screenshot below you'll ne
 
 ![Smartscreen error](http://i.imgur.com/7Vnk7hK.png)
 
+Choose "Go to downloads" and right click on the RetriX package
+
+![Downloads](http://i.imgur.com/ziQPvb8.png)
