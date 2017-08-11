@@ -1,6 +1,6 @@
 If after downloading RetriX you see an error like the screenshot below you'll need to follow these instructions.
 
-![Smartscreen error](http://i.imgur.com/7Vnk7hK.png)
+![Smartscreen error browser](http://i.imgur.com/7Vnk7hK.png)
 
 Choose "Go to downloads" and right click on the RetriX package
 
@@ -9,3 +9,9 @@ Choose "Go to downloads" and right click on the RetriX package
 Select "Run anyway"
 
 ![Context menu](http://i.imgur.com/ymYyiCe.png)
+
+Should you get an error screen like this
+
+![Smartscreen error desktop](http://i.imgur.com/XTphyMv.png)
+
+Click on "
