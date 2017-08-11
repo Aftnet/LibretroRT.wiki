@@ -24,6 +24,19 @@ Given enough time and installs, Smartscreen will start trusting RetriX and the a
 
 # How to use
 ## Starting games
+
+From the start page, select which game system you want to use.
+
+![RetriX main page](http://i.imgur.com/d5V474D.png)
+
+This will open a file picker for you to choose which game ROM to start.
+
+In case of games made up of multiple files (usually .bin/.cue CD images), you will see the following message
+
+![Multiple files ntification](http://i.imgur.com/e32Extt.png)
+
+Clicking OK will show a folder picker: you should use this to pick the folder holding the files that make up the game.
+
 ## Installing BIOS files
 ## In game controls
 ### Gamepad
