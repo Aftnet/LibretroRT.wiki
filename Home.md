@@ -23,6 +23,7 @@ Follow [these steps](https://github.com/Aftnet/LibretroRT/wiki/Installing-apps-b
 Given enough time and installs, Smartscreen will start trusting RetriX and the above won't be needed anymore.
 
 # How to use
+
 ## Starting games
 
 From the start page, select which game system you want to use.
@@ -38,6 +39,16 @@ In case of games made up of multiple files (usually .bin/.cue CD images), you wi
 Clicking OK will show a folder picker: you should use this to pick the folder holding the files that make up the game.
 
 ## Installing BIOS files
+
+Some game systems emulators require the original devices' BIOS files to run.
+While these files are not included in RetriX, installing them is straightforward: go to the settings page and you will see a list of all required BIOS files.
+
+![RretriX bios list](http://i.imgur.com/eQiZXDA.png)
+
+RetriX expects specific versions of each BIOS file and will refuse to install different ones: RetriX computes the [MD5 hash](https://en.wikipedia.org/wiki/MD5) of the file selected and refuses it if it doesn't match the one listed. File name is not considered at all, so just renaming a file will not make it work.
+
+To install a BIOS file, click the "Import" button and use the file picker to select the appropriate file: if the file is accepted the button will become greyed out. You will only have to do this once: quitting and restarting RetriX as well as upgrading will preserve installed BIOS files.
+
 ## In game controls
 ### Gamepad
 ### Keyboard
