@@ -18,7 +18,7 @@ RetriX is a UWP app that is distributed outside of the Windows 10 app store, sin
 
 As of right now, RetriX install packages are marked as untrusted by [Smartscreen](https://support.microsoft.com/en-us/help/17443/windows-internet-explorer-smartscreen-filter-faq): this is because RetriX is a new app that has had few downloads and not because of any malicious behaviour.
 
-Follow [these steps](#) to install an app blocked by Smartscreen.
+Follow [these steps](https://github.com/Aftnet/LibretroRT/wiki/Installing-apps-blocked-by-Smartscreen) to install an app blocked by Smartscreen.
 
 Given enough time and installs, Smartscreen will start trusting RetriX and the above won't be needed anymore.
 
