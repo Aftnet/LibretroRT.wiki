@@ -20,6 +20,8 @@ As of right now, RetriX install packages are marked as untrusted by [Smartscreen
 
 Follow [these steps](#) to install an app blocked by Smartscreen.
 
+Given enough time and installs, Smartscreen will start trusting RetriX and the above won't be needed anymore.
+
 # How to use
 ## Starting games
 ## Installing BIOS files
