@@ -84,11 +84,19 @@ Commands from left to right:
 
 If you are using a gamepad and use the d-pad or left analog stick to focus on commands and A as usual to select.
 
+### Displaying the overlay
+
+There are many ways of displaying the overlay:
+
+- Move the mouse pointer over the game player area (just like a video player)
+- Tap on the game player area if using a touch screen; tap again to hide
+- On a gamepad, press Menu/Select, then Option/Start while keeping the first button pressed. This will also pause the game. Use the same key combination to hide the overlay and resume at the same time.
+
 ### Pausing games
 
 The "pause" command discussed here should not be confused with a game's own pause functionality. RetriX can pause games at any time, regardless of the game's actual logic by simply not giving them CPU time. Sometimes you may end up pausing the game both in game and in RetriX, which means you'll need to unpause twice to continue playing.
 
-### Saving and restoring game state
+## Saving and restoring game state
 
 Activating the save/load command will show you a list of state save slots: use them to save and restore the game's state. Useful when needing to take a break between save points or to retry difficult sections...
 
