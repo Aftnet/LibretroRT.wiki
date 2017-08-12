@@ -92,6 +92,8 @@ There are many ways of displaying the overlay:
 - Tap on the game player area if using a touch screen; tap again to hide
 - On a gamepad, press Menu/Select, then Option/Start while keeping the first button pressed. This will also pause the game. Use the same key combination to hide the overlay and resume at the same time.
 
+The overlay autohides after a few seconds if no mouse/keyboard activity is detected while the game is running.
+
 ### Pausing games
 
 The "pause" command discussed here should not be confused with a game's own pause functionality. RetriX can pause games at any time, regardless of the game's actual logic by simply not giving them CPU time. Sometimes you may end up pausing the game both in game and in RetriX, which means you'll need to unpause twice to continue playing.
