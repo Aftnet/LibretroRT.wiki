@@ -84,11 +84,27 @@ Commands from left to right:
 
 If you are using a gamepad and use the d-pad or left analog stick to focus on commands and A as usual to select.
 
+### Pausing games
+
+The "pause" command discussed here should not be confused with a game's own pause functionality. RetriX can pause games at any time, regardless of the game's actual logic by simply not giving them CPU time. Sometimes you may end up pausing the game both in game and in RetriX, which means you'll need to unpause twice to continue playing.
+
+### Saving and restoring game state
+
+Activating the save/load command will show you a list of state save slots: use them to save and restore the game's state. Useful when needing to take a break between save points or to retry difficult sections...
+
+![In game overlay](http://i.imgur.com/H8sJbMj.png)
+
 ## Gamepad
 
-Only Xinput compatible gamepads are supported. It is *highly* recommended to use a 2nd generation Xbox One gamepad (the ones supporting Bluetooth connectivity, [here is a guide explaining how to identify them](https://support.xbox.com/en-GB/xbox-on-windows/accessories/connect-and-troubleshoot-xbox-one-bluetooth-issues-windows-10)), and it is the only option for Windows Mobile.
+Only Xinput compatible gamepads are supported. It is *highly* recommended to use an Xbox One gamepad, preferably a Bluetooth compatible one ([here is a guide explaining how to identify them](https://support.xbox.com/en-GB/xbox-on-windows/accessories/connect-and-troubleshoot-xbox-one-bluetooth-issues-windows-10)), as it is the only option for Windows Mobile.
 
 ## Keyboard
+
+Current key bindings are:
+- Arrow keys -> D-PAD
+- Z,X,A,S -> Face buttons (A,B,X,Y on gamepad)
+- O,P -> Select, Start
+
 ## Touch
 
 If RetriX detects a system with:
@@ -96,6 +112,4 @@ If RetriX detects a system with:
 - No attached keyboard
 - A touchscreen
 
-it will automatically display a virtual touch gamepad.
-
-As soon as a suitable input device is connect the virtual gamepad will hide again.
+it will automatically display a virtual touch gamepad. As soon as a suitable input device is connect the virtual gamepad will hide again.
