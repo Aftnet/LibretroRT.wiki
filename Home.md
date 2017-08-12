@@ -102,18 +102,18 @@ Activating the save/load command will show you a list of state save slots: use t
 
 ![In game overlay](http://i.imgur.com/H8sJbMj.png)
 
-## Gamepad
+## Gamepad controls
 
 Only Xinput compatible gamepads are supported. It is *highly* recommended to use an Xbox One gamepad, preferably a Bluetooth compatible one ([here is a guide explaining how to identify them](https://support.xbox.com/en-GB/xbox-on-windows/accessories/connect-and-troubleshoot-xbox-one-bluetooth-issues-windows-10)), as it is the only option for Windows Mobile.
 
-## Keyboard
+## Keyboard controls
 
 Current key bindings are:
 - Arrow keys -> D-PAD
 - Z,X,A,S -> Face buttons (A,B,X,Y on gamepad)
 - O,P -> Select, Start
 
-## Touch
+## Touch controls
 
 If RetriX detects a system with:
 - No attached gamepad
@@ -121,3 +121,15 @@ If RetriX detects a system with:
 - A touchscreen
 
 it will automatically display a virtual touch gamepad. As soon as a suitable input device is connect the virtual gamepad will hide again.
+
+## Other shortcuts
+
+### Toggling fullscreen
+
+- On touch screen: double tap on game player area
+- On keyboard: Left Shift + Enter, Esc to exit fullscreen
+
+### Save/Load state
+
+- On keyboard: Shift + 1-6 to save state to corresponding slot
+- On Keyboard 1-6 to load state from corresponding slot
