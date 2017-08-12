@@ -79,10 +79,23 @@ Commands from left to right:
 - Save/load state
 - Stop game and return to system selection page
 - Pause/resume game
+- Reset
 - Toggle full screen (where supported - not Xbox One)
 
 If you are using a gamepad and use the d-pad or left analog stick to focus on commands and A as usual to select.
 
-### Gamepad
-### Keyboard
-### Touch
+## Gamepad
+
+Only Xinput compatible gamepads are supported. It is *highly* recommended to use a 2nd generation Xbox One gamepad (the ones supporting Bluetooth connectivity, [here is a guide explaining how to identify them](https://support.xbox.com/en-GB/xbox-on-windows/accessories/connect-and-troubleshoot-xbox-one-bluetooth-issues-windows-10)), and it is the only option for Windows Mobile.
+
+## Keyboard
+## Touch
+
+If RetriX detects a system with:
+- No attached gamepad
+- No attached keyboard
+- A touchscreen
+
+it will automatically display a virtual touch gamepad.
+
+As soon as a suitable input device is connect the virtual gamepad will hide again.
